@@ -1,5 +1,10 @@
-<h1 align="center">Hi there, I'm Steven Thach 👋</h1>
-<h3 align="center">Full-Stack Developer · React / Next.js · Ho Chi Minh City</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Steven%20Thach&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Steven Thach" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;React+%2F+Next.js+%2F+React+Native;Node.js+%2F+NestJS+%2F+.NET;Based+in+Ho+Chi+Minh+City" alt="Full-Stack Developer based in Ho Chi Minh City" />
+</p>
 
 <p align="center">
   <a href="mailto:thachsteven.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -12,10 +17,10 @@
 
 Full-stack developer with **5+ years of experience**, focused on the frontend. I build web and mobile products from system design through deployment, and I'm comfortable taking over an existing codebase.
 
-- 💼 Currently a **Frontend Developer at Truckplanner A/S** (Denmark), working on a transport management system
-- 🌏 Have built products for clients in **Korea, Denmark and Vietnam**
-- 📱 Have released apps to the **App Store** and **Google Play**
-- 🛠️ Enjoy building side projects in my own time
+- 🚀 Turning business workflows into clean, reliable web products
+- 🌏 Experienced working with international teams and clients across **Korea, Denmark and Vietnam**
+- 📱 Shipped mobile apps to the **App Store** and **Google Play**
+- 💡 Building side projects to explore ideas and keep learning
 
 ---
 
@@ -77,4 +82,8 @@ Full-stack developer with **5+ years of experience**, focused on the frontend. I
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=thachsteven&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" width="100%" alt="" />
 </p>
