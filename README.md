@@ -80,6 +80,21 @@ Full-stack developer with **5+ years of experience**, focused on the frontend. I
 
 ---
 
+### GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=thachsteven&theme=transparent&hide_border=true&ring=0E75B6&fire=0E75B6&currStreakLabel=0E75B6&sideNums=0E75B6&currStreakNum=0E75B6&sideLabels=808080&dates=808080" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thachsteven/thachsteven/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/thachsteven/thachsteven/output/snake.svg" width="100%" alt="Contribution snake animation" />
+  </picture>
+</p>
+
+---
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=thachsteven&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
