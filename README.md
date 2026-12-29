@@ -24,17 +24,6 @@ Full-stack developer with **5+ years of experience**, focused on the frontend. I
 
 ---
 
-### What I've Built
-
-| Domain | Highlights | Stack |
-| --- | --- | --- |
-| **Online learning and exams** | Computer-based tests, grading, role-based permissions | Next.js, NestJS, PostgreSQL |
-| **Logistics (TMS)** | Order management, dispatching, fleet tracking | ExtJS, React |
-| **POS and ticketing** | Payment integration, receipt printers, barcode scanners | React, Tauri, NestJS |
-| **Automotive showroom** | 3D 360° car viewer, pre-orders, test drive booking | AngularJS, .NET, SQL Server |
-
----
-
 ### Tech Stack
 
 **Frontend and Mobile**
