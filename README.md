@@ -13,17 +13,6 @@
 
 ---
 
-### About Me
-
-Full-stack developer with **5+ years of experience**, focused on the frontend. I build web and mobile products from system design through deployment, and I'm comfortable taking over an existing codebase.
-
-- 🚀 Turning business workflows into clean, reliable web products
-- 🌏 Experienced working with international teams and clients across **Korea, Denmark and Vietnam**
-- 📱 Shipped mobile apps to the **App Store** and **Google Play**
-- 💡 Building side projects to explore ideas and keep learning
-
----
-
 ### Tech Stack
 
 **Frontend and Mobile**
